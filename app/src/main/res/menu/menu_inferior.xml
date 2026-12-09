@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tareas"
+        android:icon="@drawable/ic_tareas"
+        android:title="Tareas" />
+    <item
+        android:id="@+id/nav_nueva"
+        android:icon="@drawable/ic_add"
+        android:title="Nueva" />
+    <item
+        android:id="@+id/nav_asignaturas"
+        android:icon="@drawable/ic_asignaturas"
+        android:title="Asignaturas" />
+    <item
+        android:id="@+id/nav_ajustes"
+        android:icon="@drawable/ic_ajustes"
+        android:title="Ajustes" />
+</menu>

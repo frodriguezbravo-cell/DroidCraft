@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DroidCraft" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/acento</item>
+        <item name="colorPrimaryVariant">@color/barra</item>
+        <item name="colorOnPrimary">@color/sobre_acento</item>
+        <item name="colorSecondary">@color/acento</item>
+        <item name="colorOnSecondary">@color/sobre_acento</item>
+        <item name="colorSurface">@color/tarjeta</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorOnBackground">@color/texto</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_suave</item>
+        <item name="android:textColorHint">@color/texto_suave</item>
+        <item name="android:statusBarColor">@color/barra</item>
+        <item name="android:navigationBarColor">@color/barra</item>
+    </style>
+</resources>
