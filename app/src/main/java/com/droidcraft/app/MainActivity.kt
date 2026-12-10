@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
+import com.droidcraft.app.ui.NuevaTareaFragment
 import com.droidcraft.app.ui.TareasFragment
 import com.google.android.material.appbar.MaterialToolbar
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -24,6 +25,10 @@ class MainActivity : AppCompatActivity() {
             when (item.itemId) {
                 R.id.nav_tareas -> {
                     mostrar(TareasFragment(), "Mi agenda")
+                    true
+                }
+                R.id.nav_nueva -> {
+                    mostrar(NuevaTareaFragment(), "Nueva tarea")
                     true
                 }
                 else -> {
