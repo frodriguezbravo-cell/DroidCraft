@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/swNotificaciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:text="Notificaciones"
+        android:textColor="@color/texto"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_card"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Orden de las tareas"
+            android:textColor="@color/texto"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/rgOrden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rbFecha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Por fecha"
+                android:textColor="@color/texto" />
+
+            <RadioButton
+                android:id="@+id/rbAsignatura"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Por asignatura"
+                android:textColor="@color/texto" />
+
+        </RadioGroup>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnBorrarTodo"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Borrar todas las tareas"
+        android:textColor="@color/peligro"
+        app:strokeColor="@color/peligro" />
+
+</LinearLayout>
