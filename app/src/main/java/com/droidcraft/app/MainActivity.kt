@@ -1,9 +1,10 @@
 package com.droidcraft.app
 
 import android.os.Bundle
-import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
+import com.droidcraft.app.ui.AjustesFragment
+import com.droidcraft.app.ui.AsignaturasFragment
 import com.droidcraft.app.ui.NuevaTareaFragment
 import com.droidcraft.app.ui.TareasFragment
 import com.google.android.material.appbar.MaterialToolbar
@@ -31,10 +32,15 @@ class MainActivity : AppCompatActivity() {
                     mostrar(NuevaTareaFragment(), "Nueva tarea")
                     true
                 }
-                else -> {
-                    Toast.makeText(this, "Próximamente", Toast.LENGTH_SHORT).show()
-                    false
+                R.id.nav_asignaturas -> {
+                    mostrar(AsignaturasFragment(), "Asignaturas")
+                    true
                 }
+                R.id.nav_ajustes -> {
+                    mostrar(AjustesFragment(), "Ajustes")
+                    true
+                }
+                else -> false
             }
         }
 
